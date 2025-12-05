@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "À quelle distance minimum devez-vous vous arrêter devant un passage piéton ?",
+    "answers": [
+      "1 mètre",
+      "3 mètres",
+      "5 mètres",
+      "Juste avant le passage"
+    ],
+    "correctAnswer": 2,
+    "explication": "Il faut s'arrêter à au moins 5 mètres avant un passage piéton pour ne pas gêner la visibilité."
+  },
+  {
+    "id": 2,
+    "question": "Quelle est la vitesse maximale autorisée en agglomération ?",
+    "answers": [
+      "30 km/h",
+      "50 km/h",
+      "70 km/h",
+      "90 km/h"
+    ],
+    "correctAnswer": 1,
+    "explication": "En agglomération, la vitesse est limitée à 50 km/h, sauf indication contraire."
+  },
+  {
+    "id": 3,
+    "question": "Que signifie un feu rouge clignotant ?",
+    "answers": [
+      "Arrêt obligatoire puis passage si sécurité",
+      "Passage interdit",
+      "Ralentir et céder le passage",
+      "Feu hors service"
+    ],
+    "correctAnswer": 0,
+    "explication": "Un feu rouge clignotant impose l'arrêt absolu, mais on peut redémarrer après vérification."
+  },
+  {
+    "id": 4,
+    "question": "Quand pouvez-vous dépasser par la droite ?",
+    "answers": [
+      "Jamais",
+      "Quand le véhicule de gauche tourne à gauche",
+      "Sur autoroute uniquement",
+      "Quand il y a 3 voies"
+    ],
+    "correctAnswer": 1,
+    "explication": "Le dépassement par la droite est autorisé lorsque le véhicule de gauche indique qu'il tourne à gauche."
+  },
+  {
+    "id": 5,
+    "question": "À quelle distance devez-vous vous garer d'une intersection ?",
+    "answers": [
+      "3 mètres",
+      "5 mètres",
+      "8 mètres",
+      "10 mètres"
+    ],
+    "correctAnswer": 1,
+    "explication": "Il est interdit de stationner à moins de 5 mètres d'une intersection."
+  },
+  {
+    "id": 6,
+    "question": "Que faire quand un véhicule de secours arrive avec gyrophare ?",
+    "answers": [
+      "Accélérer pour dégager la voie",
+      "Ralentir et serrer à droite",
+      "Rester sur sa voie",
+      "Klaxonner pour prévenir"
+    ],
+    "correctAnswer": 1,
+    "explication": "Il faut ralentir et serrer à droite pour laisser passer les véhicules de secours."
+  },
+  {
+    "id": 7,
+    "question": "Quel est l'intervalle de sécurité minimum à 50 km/h ?",
+    "answers": [
+      "15 mètres",
+      "25 mètres",
+      "35 mètres",
+      "50 mètres"
+    ],
+    "correctAnswer": 1,
+    "explication": "Règle des 2 secondes : à 50 km/h, il faut laisser au moins 25 mètres."
+  },
+  {
+    "id": 8,
+    "question": "Que signifie un triangle pointillé au sol ?",
+    "answers": [
+      "Voie réservée aux bus",
+      "Cédez le passage",
+      "Stationnement interdit",
+      "Limite de zone"
+    ],
+    "correctAnswer": 1,
+    "explication": "Les triangles pointillés indiquent une ligne 'cédez le passage'."
+  },
+  {
+    "id": 9,
+    "question": "Quand devez-vous allumer vos feux de croisement ?",
+    "answers": [
+      "Seulement la nuit",
+      "Dès la tombée du jour",
+      "Quand la visibilité est inférieure à 200 m",
+      "Réponses B et C"
+    ],
+    "correctAnswer": 3,
+    "explication": "Feux obligatoires dès tombée du jour ET quand visibilité < 200 m."
+  },
+  {
+    "id": 10,
+    "question": "Que faire à un STOP ?",
+    "answers": [
+      "Ralentir sans s'arrêter",
+      "S'arrêter complètement",
+      "Céder le passage seulement",
+      "S'arrêter si véhicules en vue"
+    ],
+    "correctAnswer": 1,
+    "explication": "À un STOP, arrêt COMPLET obligatoire, même si la voie est libre."
+  },
+  {
+    "id": 11,
+    "question": "Quelle est l'alcoolémie maximale autorisée pour un permis probatoire ?",
+    "answers": [
+      "0,2 g/L",
+      "0,5 g/L",
+      "0,8 g/L",
+      "0 g/L"
+    ],
+    "correctAnswer": 3,
+    "explication": "Tolérance zéro pour les conducteurs en période probatoire."
+  },
+  {
+    "id": 12,
+    "question": "Peut-on circuler sur une bande d'arrêt d'urgence ?",
+    "answers": [
+      "Oui, pour doubler",
+      "Oui, en cas de fatigue",
+      "Non, sauf urgence",
+      "Oui, si circulation dense"
+    ],
+    "correctAnswer": 2,
+    "explication": "La bande d'arrêt d'urgence est réservée aux situations d'urgence."
+  },
+  {
+    "id": 13,
+    "question": "À quelle distance devez-vous suivre un cycliste ?",
+    "answers": [
+      "0,5 mètre",
+      "1 mètre",
+      "1,5 mètre",
+      "2 mètres"
+    ],
+    "correctAnswer": 2,
+    "explication": "Distance minimale de 1,5 mètre pour dépasser ou suivre un cycliste."
+  },
+  {
+    "id": 14,
+    "question": "Que signifie un panneau rond à fond bleu avec une flèche blanche ?",
+    "answers": [
+      "Direction obligatoire",
+      "Sens interdit",
+      "Fin d'interdiction",
+      "Parking autorisé"
+    ],
+    "correctAnswer": 0,
+    "explication": "Panneau d'obligation : suivre la direction indiquée."
+  },
+  {
+    "id": 15,
+    "question": "Quand pouvez-vous utiliser votre téléphone en conduisant ?",
+    "answers": [
+      "Avec kit mains-libres",
+      "Aux feux rouges",
+      "Jamais",
+      "En roulant lentement"
+    ],
+    "correctAnswer": 0,
+    "explication": "Seul le kit mains-libres est autorisé, mais déconseillé."
+  },
+  {
+    "id": 16,
+    "question": "Quelle est la priorité dans un carrefour sans signalisation ?",
+    "answers": [
+      "Priorité à droite",
+      "Priorité à gauche",
+      "Priorité au plus gros véhicule",
+      "Priorité à celui qui arrive en premier"
+    ],
+    "correctAnswer": 0,
+    "explication": "Règle de base : priorité à droite en l'absence de signalisation."
+  },
+  {
+    "id": 17,
+    "question": "Que faire en cas d'aquaplanage ?",
+    "answers": [
+      "Freiner brusquement",
+      "Accélérer pour traverser",
+      "Tenir fermement le volant et décélérer",
+      "Tourner rapidement"
+    ],
+    "correctAnswer": 2,
+    "explication": "Lever le pied de l'accélérateur et tenir fermement le volant sans freiner brusquement."
+  },
+  {
+    "id": 18,
+    "question": "Quand devez-vous mettre vos feux de brouillard arrière ?",
+    "answers": [
+      "Dès qu'il pleut",
+      "Visibilité < 100 m",
+      "Visibilité < 50 m",
+      "La nuit seulement"
+    ],
+    "correctAnswer": 2,
+    "explication": "Feux de brouillard arrière uniquement si visibilité inférieure à 50 mètres."
+  },
+  {
+    "id": 19,
+    "question": "À partir de quel taux d'usure les pneus doivent-ils être changés ?",
+    "answers": [
+      "1,0 mm",
+      "1,6 mm",
+      "2,0 mm",
+      "3,0 mm"
+    ],
+    "correctAnswer": 1,
+    "explication": "Usure légale minimum : 1,6 mm sur toute la bande de roulement."
+  },
+  {
+    "id": 20,
+    "question": "Combien de points perd-on si on grille un feu rouge ?",
+    "answers": [
+      "2 points",
+      "3 points",
+      "4 points",
+      "6 points"
+    ],
+    "correctAnswer": 2,
+    "explication": "Griller un feu rouge fait perdre 4 points sur le permis."
+  }
+]
